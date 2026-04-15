@@ -1,0 +1,33 @@
+body {
+    align-items: center;
+    text-align: center;
+    background-color: yellow;
+    overflow-x: none;
+    overflow-y: none;
+}
+        
+.panel {
+    height: 500px;
+    width: 1450px;
+    align-items: center;
+    background-color: red;
+    border-radius: 15px;
+}
+
+.panel label {
+    background-color: blue;
+    color: yellow;
+}
+
+.panel p {
+    color: black;
+    width: 1500px;
+}
+
+.panel button {
+    height: 100px;
+    width: 200px;
+    border-radius: 11px;
+    background-color: green;
+    color: white;
+}
